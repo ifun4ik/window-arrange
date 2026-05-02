@@ -75,8 +75,9 @@ echo "🚚 Moving $APP_NAME to /Applications..."
 rm -rf "/Applications/$APP_NAME"
 cp -R "$APP_NAME" "/Applications/"
 
+# 7. Ad-hoc sign the application bundle
+echo "🔐 Ad-hoc signing the application..."
+codesign --force --deep -s - "/Applications/$APP_NAME"
+
 echo "✅ Success! Window Arrange is now in your Applications folder."
 echo "   You can run it with: open /Applications/$APP_NAME"
-
-echo "✅ Build complete! You can now run the app with:"
-echo "   open $APP_NAME"
