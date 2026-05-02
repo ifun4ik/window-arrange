@@ -857,11 +857,19 @@ struct AboutView: View {
                 Spacer().frame(height: 10)
                 
                 // Icon
-                Image("AppIcon")
-                    .resizable()
-                    .frame(width: 84, height: 84)
-                    .clipShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
-                    .shadow(color: Color.black.opacity(0.15), radius: 8, x: 0, y: 4)
+                if let iconUrl = Bundle.main.url(forResource: "EXPORT ME", withExtension: "png", subdirectory: "AppIcon.xcassets/AppIcon.imageset"),
+                   let nsImage = NSImage(contentsOf: iconUrl) {
+                    Image(nsImage: nsImage)
+                        .resizable()
+                        .frame(width: 84, height: 84)
+                        .clipShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
+                        .shadow(color: Color.black.opacity(0.15), radius: 8, x: 0, y: 4)
+                } else {
+                    Image(systemName: "app.dashed")
+                        .resizable()
+                        .frame(width: 84, height: 84)
+                        .foregroundStyle(Color.gray)
+                }
                 
                 // Text
                 VStack(spacing: 6) {

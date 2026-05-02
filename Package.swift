@@ -14,6 +14,10 @@ let package = Package(
     targets: [
         .target(name: "WindowArrangeCore"),
         .executableTarget(name: "WindowArrange", dependencies: ["WindowArrangeCore"]),
-        .executableTarget(name: "WindowArrangeUI", dependencies: ["WindowArrangeCore"])
+        .executableTarget(
+            name: "WindowArrangeUI",
+            dependencies: ["WindowArrangeCore"],
+            resources: [.process("Resources")]
+        )
     ]
 )
