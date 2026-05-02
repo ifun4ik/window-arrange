@@ -1,0 +1,38 @@
+{
+  "pollIntervalSeconds": 2,
+  "ignoredApps": [
+    "Dock",
+    "SystemUIServer",
+    "Control Center",
+    "Notification Center",
+    "System Settings"
+  ],
+  "desktopScope": {
+    "activeDesktopOnly": true
+  },
+  "classification": {
+    "narrowMaxWidthRatio": 0.42,
+    "rightColumnMinXRatio": 0.56,
+    "rightColumnMaxWidthRatio": 0.56,
+    "minimumWidthRatio": 0.12,
+    "minimumHeightRatio": 0.25,
+    "minimumVisibleAreaRatio": 0.10,
+    "includeOffscreenWindows": false,
+    "ignoredSubroles": ["AXSystemDialog", "AXFloatingWindow"]
+  },
+  "appRules": [],
+  "layouts": {
+    "external": {
+      "targetDisplay": "largestExternal",
+      "wideFrame": { "x": 0.015, "y": 0.018, "width": 0.735, "height": 0.958 },
+      "narrowFrame": { "x": 0.758, "y": 0.018, "width": 0.227, "height": 0.958 },
+      "fullscreenFrame": { "x": 0.015, "y": 0.018, "width": 0.970, "height": 0.958 }
+    },
+    "internal": {
+      "targetDisplay": "builtin",
+      "wideFrame": { "x": 0.015, "y": 0.018, "width": 0.700, "height": 0.958 },
+      "narrowFrame": { "x": 0.730, "y": 0.018, "width": 0.255, "height": 0.958 },
+      "fullscreenFrame": { "x": 0.015, "y": 0.018, "width": 0.970, "height": 0.958 }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+.DS_Store
+.build/
+.swiftpm/
+*.swp
+*~
+DerivedData/
+*.xcuserstate
+*.xcassets/AppIcon.iconset
+AppIcon.iconset/
+AppIcon.icns
+partial.plist
+WindowArrange.app/
